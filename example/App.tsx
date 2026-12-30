@@ -81,6 +81,7 @@ function Editor() {
       </View>
 
       <PhotoCanvas
+        ref={canvas}
         style={styles.canvas}
         source={source}
         mode={mode}
