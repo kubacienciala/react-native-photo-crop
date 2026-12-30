@@ -3,7 +3,8 @@
 Native photo cropping for React Native, on iOS and Android. The gestures, the frame and the saving are all
 native, in Swift and Kotlin, built with [Nitro](https://nitro.margelo.com).
 
-<img src="https://raw.githubusercontent.com/kubacienciala/react-native-photo-crop/main/docs/demo.gif" width="300" alt="Cropping, straightening and rotating a photo">
+<img src="https://raw.githubusercontent.com/kubacienciala/react-native-photo-crop/main/docs/demo.gif" height="500" alt="Cropping, straightening and rotating a photo">
+<img src="https://raw.githubusercontent.com/kubacienciala/react-native-photo-crop/main/docs/stickers.gif" height="500" alt="Lifting a dog off a photo as a sticker, then moving, scaling and turning copies of it">
 
 - **Crop**: pan, pinch and drag the handles. Free, any fixed ratio, or a circle for avatars
 - **Straighten** by up to 45° with a dial. Empty corners never get into the crop
