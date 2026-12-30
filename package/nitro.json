@@ -1,0 +1,11 @@
+{
+  "$schema": "https://nitro.margelo.com/nitro.schema.json",
+  "cxxNamespace": ["photocrop"],
+  "ios": { "iosModuleName": "PhotoCrop" },
+  "android": { "androidNamespace": ["photocrop"], "androidCxxLibName": "PhotoCrop" },
+  "autolinking": {
+    "PhotoCanvas": { "ios": { "language": "swift", "implementationClassName": "HybridPhotoCanvas" }, "android": { "language": "kotlin", "implementationClassName": "HybridPhotoCanvas" } },
+    "PhotoPicker": { "ios": { "language": "swift", "implementationClassName": "HybridPhotoPicker" }, "android": { "language": "kotlin", "implementationClassName": "HybridPhotoPicker" } }
+  },
+  "ignorePaths": ["node_modules"]
+}

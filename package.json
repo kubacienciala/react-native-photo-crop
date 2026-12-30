@@ -1,0 +1,12 @@
+{
+  "name": "react-native-photo-crop-repo",
+  "private": true,
+  "workspaces": ["package", "example"],
+  "scripts": {
+    "codegen": "npm run codegen -w react-native-photo-crop",
+    "build": "npm run build -w react-native-photo-crop",
+    "test": "mkdir -p node_modules/.cache && swiftc -O package/ios/CropMath.swift tests/main.swift -o node_modules/.cache/geometry && node_modules/.cache/geometry",
+    "typecheck": "tsc --noEmit -p package && tsc --noEmit -p example"
+  },
+  "devDependencies": { "typescript": "~6.0.3" }
+}

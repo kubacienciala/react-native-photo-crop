@@ -1,0 +1,41 @@
+{
+  "name": "react-native-photo-crop",
+  "version": "1.0.0",
+  "description": "Native photo cropping for React Native: pan, pinch, straighten, rotate, ratios and circles, at full resolution",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "react-native": "src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "react-native": "./src/index.ts",
+      "default": "./lib/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "lib",
+    "ios/**/*.swift",
+    "android/src/main",
+    "android/build.gradle",
+    "android/CMakeLists.txt",
+    "nitrogen/generated",
+    "nitro.json",
+    "*.podspec",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "codegen": "nitrogen",
+    "build": "tsc -p tsconfig.build.json",
+    "prepack": "npm run codegen && npm run build && cp ../README.md ../LICENSE ."
+  },
+  "keywords": ["react-native", "expo", "nitro", "crop", "image-crop", "photo-crop", "crop-picker", "avatar", "straighten", "image-editor", "ios", "android"],
+  "repository": { "type": "git", "url": "git+https://github.com/kubacienciala/react-native-photo-crop.git", "directory": "package" },
+  "bugs": { "url": "https://github.com/kubacienciala/react-native-photo-crop/issues" },
+  "homepage": "https://github.com/kubacienciala/react-native-photo-crop#readme",
+  "license": "MIT",
+  "author": "kubacienciala (https://github.com/kubacienciala)",
+  "peerDependencies": { "react": "*", "react-native": ">=0.78", "react-native-nitro-modules": ">=0.37.2" },
+  "devDependencies": { "nitrogen": "0.37.2" }
+}

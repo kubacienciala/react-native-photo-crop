@@ -1,0 +1,16 @@
+{
+  "name": "photo-crop-example",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.ts",
+  "scripts": { "start": "expo start", "ios": "expo run:ios" },
+  "dependencies": {
+    "expo": "~58.1.5",
+    "react": "19.3.0",
+    "react-native": "0.88.2",
+    "react-native-nitro-modules": "0.37.2",
+    "react-native-photo-crop": "*",
+    "react-native-safe-area-context": "~5.11.1"
+  },
+  "devDependencies": { "@types/react": "~19.3.0" }
+}

@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "PhotoDemo",
+    "slug": "photo-crop-example",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#000000",
+    "ios": {
+      "bundleIdentifier": "com.kubacienciala.photolab",
+      "buildNumber": "1",
+      "infoPlist": {
+        "CFBundleDisplayName": "Photo Lab",
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSPhotoLibraryAddUsageDescription": "Photo Lab saves the photos you edit to your library."
+      }
+    },
+    "icon": "./assets/icon.png",
+    "android": {
+      "package": "com.kubacienciala.photolab",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#8a5a9c"
+      }
+    }
+  }
+}

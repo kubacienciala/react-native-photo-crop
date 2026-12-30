@@ -1,0 +1,25 @@
+node_modules
+.DS_Store
+.expo
+dist
+*.tgz
+/build-*
+/demo*.mp4
+
+# Made by `npm run codegen` and `npm run build`
+package/nitrogen
+package/lib
+package/README.md
+package/LICENSE
+package/android/build
+package/android/.cxx
+
+# Made by `npx expo prebuild`
+example/ios
+example/android
+
+# Test photo from the iOS Simulator. Local use only, do not publish.
+example/assets/leaf*
+
+# Signing for our own TestFlight builds
+scripts/ExportOptions.plist
