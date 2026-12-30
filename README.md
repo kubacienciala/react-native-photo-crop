@@ -117,6 +117,19 @@ Opens the system photo picker, which needs no permission. Resolves to `{ uri, wi
 | `UNSUPPORTED`, `UNSUPPORTED_IOS`, `SIMULATOR` | Stickers need iOS 17 and a real iPhone |
 | `NO_SUBJECT` | Nothing in the photo stands out from the background |
 
+## Benchmark
+
+Median time to save a square crop at full size, next to the cropper of `react-native-image-crop-picker` 0.52.0:
+
+| Photo | iOS, this library | iOS, image-crop-picker | Android, this library | Android, image-crop-picker |
+| --- | --- | --- | --- | --- |
+| 12 MP | 217 ms | 697 ms | 176 ms | 940 ms |
+| 48 MP | 730 ms | 1023 ms | 528 ms | 3432 ms |
+
+Measured on a simulator and an emulator, not on phones. On iOS most of the difference is the time
+image-crop-picker takes to close its own screen. Memory, quality and the method are in
+[the full benchmark](https://github.com/kubacienciala/react-native-photo-crop/blob/main/docs/benchmark.md).
+
 ## Limits
 
 - HDR gain maps are not kept, so HDR photos are saved as standard ones
