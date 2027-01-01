@@ -1,6 +1,6 @@
 {
   "name": "react-native-photo-crop",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Native photo cropping for React Native: pan, pinch, straighten, rotate, ratios and circles, at full resolution",
   "main": "lib/index.js",
   "types": "lib/index.d.ts",
